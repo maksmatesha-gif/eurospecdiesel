@@ -814,3 +814,54 @@ h4 { font-size: 1.05rem; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* ===== Updates for engine overhaul focus ===== */
+.services__grid--4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+@media (max-width: 1023px) {
+  .services__grid--4 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .services__grid--4 { grid-template-columns: 1fr; }
+}
+
+.service-card__photo--text {
+  min-height: 120px;
+  background: linear-gradient(145deg, #1a1d22 0%, #252a32 100%);
+}
+.service-card__emoji {
+  font-size: 48px;
+  line-height: 1;
+  filter: grayscale(0.15);
+}
+
+.type-chip__icon {
+  display: block;
+  font-size: 28px;
+  margin-bottom: 6px;
+  line-height: 1;
+}
+
+.equipment-card--text {
+  display: flex;
+  flex-direction: column;
+  min-height: 180px;
+}
+.equipment-card__icon {
+  font-size: 36px;
+  padding: 24px 18px 0;
+  line-height: 1;
+}
+.equipment-card--text figcaption {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.trust__num {
+  font-size: 1.35rem;
+}
+@media (max-width: 640px) {
+  .trust__num { font-size: 1.2rem; }
+}
